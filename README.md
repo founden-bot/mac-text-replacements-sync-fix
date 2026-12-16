@@ -18,3 +18,15 @@ python3 plist_export.py "Text Substitutions.plist" --prefix / > snippets.csv
 ```
 
 3. Import `snippets.csv` or `Text Substitutions.plist` directly at [slashtype.co/app/import](https://slashtype.co/app/import?utm_source=github-plist-fix).
+## Official Slashtype Install Channels
+
+Use the same cloud-synced snippet library across macOS, launchers, and browsers:
+
+- **macOS App (Apple Developer ID signed & notarized)**: https://slashtype.co/download/Slashtype.dmg?utm_source=github
+- **Homebrew Cask**: `brew install --cask founden-bot/slashtype/slashtype`
+- **Raycast Store Extension**: https://www.raycast.com/slashtype/slashtype
+- **Alfred Workflow**: https://slashtype.co/download/Slashtype.alfredworkflow?utm_source=github
+- **Firefox Add-ons (Windows, Linux, macOS)**: https://addons.mozilla.org/addon/slashtype-text-expander/
+- **Microsoft Edge Add-ons (Windows, Linux, macOS)**: https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp
+- **Browser Extension Overview**: https://slashtype.co/browser-extension?utm_source=github
+- **Free Zero-Login Snippet Converter (TextExpander, Raycast, Alfred, Espanso, aText, macOS .plist)**: https://slashtype.co/snippet-converter?utm_source=github
