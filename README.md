@@ -9,6 +9,10 @@ This lightweight Python utility exports your dragged `Text Substitutions.plist` 
 - **Browser-based plist converter (no install):** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-plist-fix)
 - **Native Swift Mac text expander (free 20 snippets, $39 once for 5 Macs, $240/yr flat Team for 25 Macs):** [slashtype.co/mac-text-replacements](https://slashtype.co/mac-text-replacements?utm_source=github-plist-fix)
 
+## When the two Macs have different shortcuts
+
+Export Text Substitutions.plist on both Macs first. Review differences and keep both versions of a shortcut under separate keywords when needed. [Compare both exports locally](https://slashtype.co/merge-snippets?utm_source=github-plist-fix&utm_medium=readme&utm_campaign=two-macs) and download the merged JSON for free. Your original files stay unchanged.
+
 ## Usage
 
 1. Open **System Settings > Keyboard > Text Replacements**, select all rows (`Cmd+A`), and drag them onto your Desktop to create `Text Substitutions.plist`.
